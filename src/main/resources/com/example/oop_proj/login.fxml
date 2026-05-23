@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="410.0" prefWidth="610.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oop_proj.AuthController">
+    <children>
+        <VBox layoutX="320.0" layoutY="88.0" prefHeight="192.0" prefWidth="279.0">
+            <children>
+                <Label prefHeight="34.0" prefWidth="89.0" text="NAME:" />
+                <TextField fx:id="txtUsername" />
+                <Label prefHeight="31.0" prefWidth="135.0" text="PASSWORD:" />
+                <PasswordField fx:id="txtPassword" />
+                <Button fx:id="btnLogin" mnemonicParsing="false" onAction="#handleLogin" prefHeight="39.0" prefWidth="283.0" text="LOG IN" />
+                <Button fx:id="btnGoToSignUp" mnemonicParsing="false" onAction="#navigateToSignUp" prefHeight="41.0" prefWidth="294.0" text="SIGN UP" />
+            </children>
+        </VBox>
+        <HBox layoutX="61.0" layoutY="168.0" prefHeight="64.0" prefWidth="240.0">
+            <children>
+                <Label prefHeight="64.0" prefWidth="241.0" text="STUDENT MANAGEMENT SYSTEM" textAlignment="CENTER" wrapText="true" />
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>
